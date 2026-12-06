@@ -155,5 +155,9 @@ This project provided hands-on experience with Splunk Enterprise and its Search 
 It represents my foundational experience with Splunk and my continued development toward a SOC Analyst role.
 
 <div>
+  <img src="Dashboard/Clodflare-Dashboard-2026-12-06 142252.png">
+</div>
+
+<div>
   <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=splunk&logoColor=white" width=300px height=150px />
 </div>
