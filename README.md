@@ -154,6 +154,7 @@ This project helped me develop foundational Splunk and SPL skills and understand
 This project provided hands-on experience with Splunk Enterprise and its Search Processing Language. By analysing sample Cloudflare WAF logs and developing a monitoring dashboard, I gained a practical understanding of SIEM-based log analysis, event filtering, statistical aggregation, and security data visualization.
 It represents my foundational experience with Splunk and my continued development toward a SOC Analyst role.
 
+## 9. Dashboard
 <div>
   <img src="Dashboard/Clodflare-Dashboard-2026-12-06 142252.png">
 </div>
