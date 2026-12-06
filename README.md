@@ -115,7 +115,7 @@ source="cloudflare_http_requests_full_.json" host="splunk" sourcetype="_json"
 
 ## 5. SPL Concepts Practised
 
-During this project, I gained practical experience with the following SPL commands:
+During this project, I used practical experience with the following SPL commands:
 
 | SPL Command | Application |
 |---|---|
